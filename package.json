@@ -1,0 +1,15 @@
+{
+  "name": "email-maker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://github.com/KarlKfoury/email-maker.git",
+  "author": "SuperAdam47 <hermelindo.lopez0714@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "fcs": "^0.1.3",
+    "fs": "^0.0.1-security",
+    "nodelearn": "^1.0.0",
+    "prompt-sync": "^4.2.0",
+    "puppeteer": "^22.3.0"
+  }
+}
