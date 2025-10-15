@@ -1,4 +1,4 @@
-# email-maker
+# email-maker & outlook creator
 screen scraper automating the creation of user-specified number of outlook emails (node.js/puppeteer) 
 
 Requirements: 
@@ -11,6 +11,10 @@ Requirements:
 -chromium headless browser
 
 -empty file named "emails"
+
+-bypassing captcha
+
+-turning proxy 
 
 
 
